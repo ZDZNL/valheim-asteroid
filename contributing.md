@@ -187,4 +187,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Valheim · Updated 2027-01-01 · Shared under the MIT License*
+*Valheim · Updated 2027-01-02 · Shared under the MIT License*
